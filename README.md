@@ -21,6 +21,5 @@ Dự án thực hành triển khai Odoo 19.0 Community và PostgreSQL 15 bằng 
 
 ## Definition of Done
 - Chạy được trên Docker sạch, không lỗi.
-- Có test hoặc UAT đạt theo yêu cầu của task.
+- Có test đạt theo yêu cầu của task.
 - Đã qua Pull Request và được review.
-- Không commit `.env`, `config/odoo.conf` hay dữ liệu thật.
