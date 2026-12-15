@@ -7,7 +7,7 @@ Dự án thực hành triển khai Odoo 19.0 Community và PostgreSQL 15 bằng 
 |---|---|---|---|
 | Nguyễn Minh Nhật | 070206006644 | Nhóm trưởng, Scrum Master | [MinhNhatUTH](https://github.com/MinhNhatUTH) |
 | ĐIỀN_HỌ_TÊN_KIÊN | ĐIỀN_MSSV | Phát triển addon | [ĐIỀN_USERNAME](https://github.com/ĐIỀN_USERNAME) |
-| ĐIỀN_HỌ_TÊN_MINH | ĐIỀN_MSSV | Nghiệp vụ ERP và kiểm thử | [ĐIỀN_USERNAME](https://github.com/ĐIỀN_USERNAME) |
+| Hồ Khải Minh | 080207011508 | Nghiệp vụ ERP và kiểm thử | [minhphethuoc0507-cyber](https://github.com/minhphethuoc0507-cyber) |
 
 ## Liên kết dự án
 - GitHub nhóm (repo này): https://github.com/MinhNhatUTH/odoo-erp-19-community
